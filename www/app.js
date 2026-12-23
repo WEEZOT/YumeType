@@ -4965,4 +4965,42 @@ if (stitchFileInput) {
     }
   });
 }
-  
+  // --- Google AdMob (Mode Tes) ---
+let admobReady = false;
+const ADMOB_BANNER_ID = 'ca-app-pub-3940256099942544/6300978111'; // ID Tes Banner Google
+
+async function initAdMob() {
+  const admob = window.Capacitor?.Plugins?.AdMob;
+  if (!admob || admobReady) return;
+  try {
+    await admob.initialize({ initializeForTesting: true });
+    admobReady = true;
+    showHomeBanner();
+  } catch (e) {
+    console.error('AdMob init error:', e);
+  }
+}
+
+async function showHomeBanner() {
+  const admob = window.Capacitor?.Plugins?.AdMob;
+  if (!admob || !admobReady) return;
+  try {
+    await admob.showBanner({
+      adId: ADMOB_BANNER_ID,
+      adSize: 'ADAPTIVE_BANNER',
+      position: 'BOTTOM_CENTER',
+      margin: 60, // Jarak 60px dari bawah agar tidak menutupi menu navigasi Beranda
+      isTesting: true
+    });
+  } catch (e) {}
+}
+
+async function hideHomeBanner() {
+  const admob = window.Capacitor?.Plugins?.AdMob;
+  if (!admob || !admobReady) return;
+  try {
+    await admob.hideBanner();
+  } catch (e) {}
+}
+
+initAdMob();
