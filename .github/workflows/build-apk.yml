@@ -30,6 +30,7 @@ jobs:
       - name: Generate & Sync Android Project
         run: |
           npx cap add android
+          sed -i 's/<\/manifest>/<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" \/><uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" \/><\/manifest>/' android/app/src/main/AndroidManifest.xml
           npx --yes @capacitor/assets generate --android
           npx cap sync android
 
