@@ -4328,12 +4328,14 @@ function showHomeScreen() {
   viewport.style.display = 'none';
   updateHomeUI();
   homeScreen.style.display = 'flex';
+  showHomeBanner();
 }
 
 function hideHomeScreen() {
   if (!homeScreen) return;
   homeScreen.style.display = 'none';
   viewport.style.display = '';
+  hideHomeBanner();
 }
 
 function updateHomeUI() {
