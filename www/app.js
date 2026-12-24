@@ -4306,7 +4306,7 @@ const btnContactDev = document.getElementById('btn-contact-dev');
 
 if (btnContactDev) {
   btnContactDev.addEventListener('click', () => {
-    window.open('https://www.tumblr.com/weezot', '_system');
+    window.open('https://tako.id/Weezo', '_system');
   });
 }
 
