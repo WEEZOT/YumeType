@@ -4969,13 +4969,13 @@ if (stitchFileInput) {
 }
   // --- Google AdMob (Mode Tes) ---
 let admobReady = false;
-const ADMOB_BANNER_ID = 'ca-app-pub-3940256099942544/6300978111'; // ID Tes Banner Google
+const ADMOB_BANNER_ID = 'ca-app-pub-3374509880490640/8498155585'; // ID Tes Banner Google
 
 async function initAdMob() {
   const admob = window.Capacitor?.Plugins?.AdMob;
   if (!admob || admobReady) return;
   try {
-    await admob.initialize({ initializeForTesting: true });
+    await admob.initialize({ initializeForTesting: false });
     admobReady = true;
     showHomeBanner();
   } catch (e) {
@@ -4992,7 +4992,7 @@ async function showHomeBanner() {
       adSize: 'ADAPTIVE_BANNER',
       position: 'BOTTOM_CENTER',
       margin: 60, // Jarak 60px dari bawah agar tidak menutupi menu navigasi Beranda
-      isTesting: true
+      isTesting: false
     });
   } catch (e) {}
 }
