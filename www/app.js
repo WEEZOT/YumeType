@@ -4969,9 +4969,11 @@ if (stitchFileInput) {
 }
   // --- Google AdMob (Mode Tes) ---
 let admobReady = false;
+const ENABLE_ADMOB = false;
 const ADMOB_BANNER_ID = 'ca-app-pub-3374509880490640/8498155585'; // ID Tes Banner Google
 
 async function initAdMob() {
+  if (!ENABLE_ADMOB) return;
   const admob = window.Capacitor?.Plugins?.AdMob;
   if (!admob || admobReady) return;
   try {
@@ -4984,6 +4986,7 @@ async function initAdMob() {
 }
 
 async function showHomeBanner() {
+  if (!ENABLE_ADMOB) return;
   const admob = window.Capacitor?.Plugins?.AdMob;
   if (!admob || !admobReady) return;
   try {
