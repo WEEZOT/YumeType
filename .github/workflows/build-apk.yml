@@ -31,7 +31,7 @@ jobs:
         run: |
           npx cap add android
           sed -i 's/<\/manifest>/<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" \/><uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" \/><\/manifest>/' android/app/src/main/AndroidManifest.xml
-          sed -i 's/<\/application>/<meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-3940256099942544~3347511713" \/><\/application>/' android/app/src/main/AndroidManifest.xml
+          sed -i 's/<\/application>/<meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-3374509880490640~1465843377" \/><\/application>/' android/app/src/main/AndroidManifest.xml
           npx --yes @capacitor/assets generate --android
           npx cap sync android
 
