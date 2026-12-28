@@ -45,7 +45,7 @@ Format PNG atau JPG. Isi kolom **Nama File** sesuai kebutuhan:
 | `;A 001` | Semua tab, dinomori mulai 001 |
 | `;A 001 ;stop 30` | Tab 1 sampai 30, dinomori mulai 001 |
 
-Hasil disimpan ke folder yang kamu pilih. Jika tidak memilih, masuk ke `Documents/YumeType`.
+Hasil disimpan ke folder yang kamu pilih. Jika tidak memilih, masuk ke `Android/data/YumeType`.
 
 ## Gestur
 
@@ -53,5 +53,4 @@ Hasil disimpan ke folder yang kamu pilih. Jika tidak memilih, masuk ke `Document
 - Ketuk 3 jari: Redo
 
 ## Catatan
-
-Gunakan hanya untuk karya yang kamu punya hak atau izin untuk mengolahnya. Dukung kreator aslinya.
+Jangan lupa kirim kopi atau ambacong akan mendatangi rumahmu.
